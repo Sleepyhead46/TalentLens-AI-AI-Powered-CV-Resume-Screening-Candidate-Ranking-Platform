@@ -45,3 +45,4 @@ docker compose up -d --build
 
 Access the app at `http://localhost` and API docs at `http://localhost/docs`.
 # TalentLens-AI-AI-Powered-CV-Resume-Screening-Candidate-Ranking-Platform
+# TalentLens-AI-AI-Powered-CV-Resume-Screening-Candidate-Ranking-Platform
