@@ -26,6 +26,28 @@ class Settings(BaseSettings):
     DATABASE_URL: str = "postgresql+asyncpg://talentlens:talentlens_secret@localhost:5432/talentlens_db"
     SYNC_DATABASE_URL: str = "postgresql+psycopg2://talentlens:talentlens_secret@localhost:5432/talentlens_db"
 
+    @field_validator("DATABASE_URL", mode="before")
+    @classmethod
+    def normalize_async_database_url(cls, v: str) -> str:
+        """Normalize standard postgres:// or postgresql:// URLs to use asyncpg."""
+        if isinstance(v, str):
+            if v.startswith("postgres://"):
+                return v.replace("postgres://", "postgresql+asyncpg://", 1)
+            if v.startswith("postgresql://"):
+                return v.replace("postgresql://", "postgresql+asyncpg://", 1)
+        return v
+
+    @field_validator("SYNC_DATABASE_URL", mode="before")
+    @classmethod
+    def normalize_sync_database_url(cls, v: str) -> str:
+        """Normalize standard postgres:// or postgresql:// URLs to use psycopg2."""
+        if isinstance(v, str):
+            if v.startswith("postgres://"):
+                return v.replace("postgres://", "postgresql+psycopg2://", 1)
+            if v.startswith("postgresql://"):
+                return v.replace("postgresql://", "postgresql+psycopg2://", 1)
+        return v
+
     # Redis & Celery
     REDIS_URL: str = "redis://localhost:6379/0"
     CELERY_BROKER_URL: str = "redis://localhost:6379/1"
