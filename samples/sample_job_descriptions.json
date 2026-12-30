@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Senior Python Backend Engineer",
+    "department": "Engineering",
+    "location": "Remote",
+    "employment_type": "full_time",
+    "seniority_level": "senior",
+    "min_experience_years": 4,
+    "required_skills": ["Python", "FastAPI", "PostgreSQL", "Docker", "Redis"],
+    "preferred_skills": ["Kubernetes", "Celery", "AWS"],
+    "education_requirements": ["Bachelor's degree in Computer Science or equivalent"],
+    "description": "We are seeking a Senior Python Backend Engineer to architect and scale high-throughput FastAPI microservices backed by PostgreSQL and Redis, containerized with Docker."
+  },
+  {
+    "title": "Frontend React TypeScript Engineer",
+    "department": "Product Engineering",
+    "location": "Hybrid - New York",
+    "employment_type": "full_time",
+    "seniority_level": "mid",
+    "min_experience_years": 3,
+    "required_skills": ["React", "TypeScript", "Tailwind CSS", "REST"],
+    "preferred_skills": ["TanStack Query", "Playwright", "Vitest"],
+    "education_requirements": ["Bachelor's degree in Software Engineering or related field"],
+    "description": "Build modern SaaS dashboards using React, TypeScript, Tailwind CSS, and TanStack Query with strong focus on accessibility and automated testing."
+  }
+]

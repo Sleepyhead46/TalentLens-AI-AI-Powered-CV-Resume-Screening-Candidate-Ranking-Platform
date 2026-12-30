@@ -1,0 +1,50 @@
+# Web Framework & Server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Validation & Settings
+pydantic==2.10.4
+pydantic-settings==2.7.1
+email-validator==2.2.0
+
+# Database & Migrations
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+psycopg2-binary==2.9.10
+alembic==1.14.0
+aiosqlite==0.20.0
+
+# Security & Auth
+pyjwt==2.10.1
+argon2-cffi==23.1.0
+passlib[bcrypt]==1.7.4
+cryptography==44.0.0
+
+# Background Tasks & Cache
+redis==5.2.1
+celery==5.4.0
+
+# AI / LLM Providers
+google-genai==1.2.0
+httpx==0.28.1
+tenacity==9.0.0
+
+# Document Processing
+pymupdf==1.25.1
+python-docx==1.1.2
+pypdf==5.1.0
+Pillow==11.0.0
+pytesseract==0.3.13
+
+# Logging & Observability
+structlog==24.4.0
+
+# Export / Reporting
+reportlab==4.2.5
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.25.0
+pytest-cov==6.0.0
+faker==33.1.0
